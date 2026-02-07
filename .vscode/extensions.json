@@ -1,7 +1,7 @@
 {
-    "recommendations": [
-      "esbenp.prettier-vscode",
-      "pflannery.vscode-versionlens",
-      "visualstudioexptteam.vscodeintellicode"
-    ]
-  }
+  "recommendations": [
+    "esbenp.prettier-vscode",
+    "legalfina.npm-version-lens",
+    "visualstudioexptteam.vscodeintellicode"
+  ]
+}
